@@ -1,7 +1,7 @@
 # Text-Based Adventure Game
 
 ## Description
-This is a Python-based text adventure game where the player navigates through different rooms in a house to complete tasks before taking an important test.
+This is a Python-based text adventure school project where the player navigates through different rooms in a house to complete tasks before taking an important test.
 
 ## Features
 - Multiple connected rooms
